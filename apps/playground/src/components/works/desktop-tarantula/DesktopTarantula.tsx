@@ -5,8 +5,9 @@ import { Button, Muted, Panel, Row } from "../common/styles";
 
 // 데스크톱 앱(Electron) 소개·다운로드. 앱 소스: github.com/Bu-Du-Dak/desktop-tarantula
 const REPO = "https://github.com/Bu-Du-Dak/desktop-tarantula";
-const DL = `${REPO}/releases/latest/download`;
-const VERSION = "1.0.0"; // shortcut: 파일 이름에 버전이 들어가서 새 릴리스마다 같이 올려야 함
+// 버전을 박은 주소라 새 릴리스가 나와도 링크가 깨지지 않는다 (설치한 앱은 자동 업데이트로 최신을 받는다)
+const VERSION = "1.1.0";
+const DL = `${REPO}/releases/download/v${VERSION}`;
 const INSTALL = `curl -fsSL https://raw.githubusercontent.com/Bu-Du-Dak/desktop-tarantula/main/install.sh | bash`;
 
 const DOWNLOADS = [
@@ -18,7 +19,10 @@ const DOWNLOADS = [
 const FEATURES = [
   ["탈피 성장", "먹이와 시간이 차면 탈피 전 → 탈피 → 말랑 → 한 령 성장. 스파이더링에서 성체까지 8령"],
   ["실제 종 21종", "나무위성 6 · 배회성 9 · 버로우성 6. 종마다 크기·성장 속도·걸음·색·먹성이 달라요"],
-  ["사냥과 식사", "메뉴에서 귀뚜라미·밀웜을 주면 거미가 다가가 덮치고, 입에 문 채 한동안 먹어요"],
+  ["사는 곳", "나무위성은 화면 위쪽, 배회성은 아래쪽, 버로우성은 굴을 파고 숨었다가 가끔 나와 돌아다녀요"],
+  ["사냥과 식사", "귀뚜라미·밀웜을 주면 덮쳐서 입에 문 채 먹어요. 버로우성은 굴 속으로, 나무위성은 은신처로 물고 가요"],
+  ["성격과 반응", "마우스를 대면 가끔 성격대로: 겁 많은 종은 도망, 사나운 종은 앞다리를 V자로 들고 내리치고, 신대륙 종은 털을 날려요"],
+  ["돌봄", "탈피 껍질과 다 먹고 뭉쳐 버린 먹이 찌꺼기를 클릭해서 치워 줘요"],
   ["타란튤라식 거미줄", "실을 뿜지 않고, 배 끝 실젖을 바닥에 대고 흔들며 걸어 다닌 자취가 실 매트가 돼요"],
   ["암수와 수명", "성비 수컷 70 : 암컷 30. 수컷은 성숙하면 짧게, 암컷은 오래 살아요"],
   ["방해 없는 펫", "투명한 부분은 클릭이 뒤 창으로 통과. 새 버전은 자동으로 받아 끌 때 설치돼요"],
