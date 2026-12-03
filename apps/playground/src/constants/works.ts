@@ -3,6 +3,7 @@ import ComingSoon from "../components/works/ComingSoon";
 import DinnerRoulette from "../components/works/dinner-roulette/DinnerRoulette";
 import PathFinding from "../components/works/path-finding/PathFinding";
 import ImageStudio from "../components/works/image-studio/ImageStudio";
+import DesktopTarantula from "../components/works/desktop-tarantula/DesktopTarantula";
 
 export type Work = {
   id: string;
@@ -39,6 +40,15 @@ export const WORKS: Work[] = [
       "브라우저 안에서 이미지를 자르고 보정하고 변환해요 서버로 전송하지 않아요",
     tags: ["Canvas", "Web Worker"],
     Component: ImageStudio,
+  },
+  {
+    id: "desktop-tarantula",
+    emoji: "🕷️",
+    title: "데스크톱 타란튤라",
+    description:
+      "바탕화면을 돌아다니는 타란튤라 다마고치 스파이더링부터 탈피로 키워요 (Mac · Windows 앱)",
+    tags: ["Electron", "Pixel Art"],
+    Component: DesktopTarantula,
   },
 ];
 
