@@ -6,7 +6,7 @@ import { Button, Muted, Panel, Row } from "../common/styles";
 // 데스크톱 앱(Electron) 소개·다운로드. 앱 소스: github.com/Bu-Du-Dak/desktop-tarantula
 const REPO = "https://github.com/Bu-Du-Dak/desktop-tarantula";
 // 버전을 박은 주소라 새 릴리스가 나와도 링크가 깨지지 않는다 (설치한 앱은 자동 업데이트로 최신을 받는다)
-const VERSION = "1.1.0";
+const VERSION = "1.1.1";
 const DL = `${REPO}/releases/download/v${VERSION}`;
 const INSTALL = `curl -fsSL https://raw.githubusercontent.com/Bu-Du-Dak/desktop-tarantula/main/install.sh | bash`;
 
@@ -48,7 +48,7 @@ export default function DesktopTarantula() {
           <h3>Desktop Tarantula</h3>
           <Muted>
             바탕화면을 돌아다니는 타란튤라 다마고치. 위에서 내려다보는 도트 그래픽으로, 스파이더링을 입양해
-            먹이를 주고 탈피를 거듭하며 성체로 키워요. Electron · TypeScript · Canvas.
+            먹이를 주고 탈피를 거듭하며 성체로 키워요 (Electron · TypeScript · Canvas)
           </Muted>
         </div>
       </Hero>
@@ -57,7 +57,7 @@ export default function DesktopTarantula() {
 
       <Panel>
         <h3>설치</h3>
-        <Muted>Mac은 터미널에 한 줄이면 끝나요 (경고 창 없이 설치하고 바로 실행).</Muted>
+        <Muted>Mac은 터미널에 한 줄이면 끝나요 (경고 창 없이 설치하고 바로 실행)</Muted>
         <Code>
           <code>{INSTALL}</code>
           <Button onClick={copy}>{copied ? "복사됨" : "복사"}</Button>
@@ -74,7 +74,7 @@ export default function DesktopTarantula() {
         </Row>
         <Muted>
           정식 인증서로 서명하지 않은 앱이라 직접 받은 설치 파일은 처음 열 때 경고가 떠요. Mac은 앱을 오른쪽 클릭 →
-          열기, Windows는 추가 정보 → 실행.
+          열기, Windows는 추가 정보 → 실행
         </Muted>
       </Panel>
 
