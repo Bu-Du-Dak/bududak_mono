@@ -87,8 +87,8 @@ export default function DesktopTarantula() {
           </a>
         </Row>
         <Muted>
-          정식 인증서로 서명하지 않은 앱이라 직접 받은 설치 파일은 처음 열 때 경고가 떠요. Mac은 앱을 오른쪽 클릭 →
-          열기, Windows는 추가 정보 → 실행
+          정식 인증서로 서명하지 않은 앱이라 직접 받은 설치 파일은 처음 열 때 경고가 떠요. Mac은 시스템 설정 → 개인정보
+          보호 및 보안 → 그래도 열기, Windows는 추가 정보 → 실행. 한 줄 설치는 경고 없이 바로 돼요
         </Muted>
       </Panel>
 
