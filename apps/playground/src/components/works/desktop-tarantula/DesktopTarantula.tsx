@@ -55,7 +55,7 @@ export default function DesktopTarantula() {
         <div>
           <h3>Desktop Tarantula</h3>
           <Muted>
-            바탕화면을 돌아다니는 타란튤라 다마고치. 위에서 내려다보는 도트 그래픽으로, 스파이더링을 입양해
+            바탕화면을 돌아다니는 타란튤라 키우기 게임. 위에서 내려다보는 도트 그래픽으로, 스파이더링을 입양해
             먹이를 주고 탈피를 거듭하며 성체로 키워요 (Electron · TypeScript · Canvas)
           </Muted>
         </div>
