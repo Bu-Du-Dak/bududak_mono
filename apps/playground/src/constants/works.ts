@@ -46,7 +46,7 @@ export const WORKS: Work[] = [
     emoji: "🕷️",
     title: "데스크톱 타란튤라",
     description:
-      "바탕화면을 돌아다니는 타란튤라를 스파이더링부터 성체까지 키우는 다마고치 (Mac · Windows 앱)",
+      "바탕화면을 돌아다니는 타란튤라를 스파이더링부터 성체까지 키우는 게임 (Mac · Windows 앱)",
     tags: ["Electron", "Pixel Art"],
     Component: DesktopTarantula,
   },

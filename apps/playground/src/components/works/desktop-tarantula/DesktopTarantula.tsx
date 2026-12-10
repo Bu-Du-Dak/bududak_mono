@@ -55,7 +55,7 @@ export default function DesktopTarantula() {
         <div>
           <h3>Desktop Tarantula</h3>
           <Muted>
-            바탕화면을 돌아다니는 타란튤라 다마고치. 위에서 내려다보는 도트 그래픽으로, 스파이더링을 입양해
+            바탕화면을 돌아다니는 타란튤라 키우기 게임. 위에서 내려다보는 도트 그래픽으로, 스파이더링을 입양해
             먹이를 주고 탈피를 거듭하며 성체로 키워요 (Electron · TypeScript · Canvas)
           </Muted>
         </div>
@@ -87,8 +87,8 @@ export default function DesktopTarantula() {
           </a>
         </Row>
         <Muted>
-          정식 인증서로 서명하지 않은 앱이라 직접 받은 설치 파일은 처음 열 때 경고가 떠요. Mac은 앱을 오른쪽 클릭 →
-          열기, Windows는 추가 정보 → 실행
+          정식 인증서로 서명하지 않은 앱이라 직접 받은 설치 파일은 처음 열 때 경고가 떠요. Mac은 시스템 설정 → 개인정보
+          보호 및 보안 → 그래도 열기, Windows는 추가 정보 → 실행. 한 줄 설치는 경고 없이 바로 돼요
         </Muted>
       </Panel>
 
