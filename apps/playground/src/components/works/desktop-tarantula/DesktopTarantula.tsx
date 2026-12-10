@@ -61,6 +61,7 @@ export default function DesktopTarantula() {
         </div>
       </Hero>
 
+      <Shot src="/works/desktop-tarantula/demo.gif" alt="바탕화면에서 사냥하고 위협하는 타란튤라 데모" width={640} height={396} />
       <Shot src="/works/desktop-tarantula/picker.png" alt="종을 고르는 입양 화면" width={1000} height={560} />
 
       <Panel>
