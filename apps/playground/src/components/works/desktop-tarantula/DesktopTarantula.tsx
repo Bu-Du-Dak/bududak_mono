@@ -6,9 +6,13 @@ import { Button, Muted, Panel, Row } from "../common/styles";
 // 데스크톱 앱(Electron) 소개·다운로드. 앱 소스: github.com/Bu-Du-Dak/desktop-tarantula
 const REPO = "https://github.com/Bu-Du-Dak/desktop-tarantula";
 // 버전을 박은 주소라 새 릴리스가 나와도 링크가 깨지지 않는다 (설치한 앱은 자동 업데이트로 최신을 받는다)
-const VERSION = "1.2.0";
+const VERSION = "1.3.0";
 const DL = `${REPO}/releases/download/v${VERSION}`;
-const INSTALL = `curl -fsSL https://raw.githubusercontent.com/Bu-Du-Dak/desktop-tarantula/main/install.sh | bash`;
+const RAW = "https://raw.githubusercontent.com/Bu-Du-Dak/desktop-tarantula/main";
+const INSTALL = [
+  { label: "Mac · 터미널", cmd: `curl -fsSL ${RAW}/install.sh | bash` },
+  { label: "Windows · PowerShell", cmd: `irm ${RAW}/install.ps1 | iex` },
+];
 
 const DOWNLOADS = [
   { label: "Mac (Apple 칩)", file: `Desktop-Tarantula-${VERSION}-mac-arm64.dmg` },
@@ -28,16 +32,17 @@ const FEATURES = [
   ["돌봄", "탈피 껍질과 다 먹고 뭉쳐 버린 먹이 찌꺼기를 클릭해서 치워 줘요"],
   ["타란튤라식 거미줄", "실을 뿜지 않고 걸어 다닌 자취가 실 매트가 돼요. 먹이가 실을 밟으면 진동으로 알아채고 달려와요"],
   ["암수와 수명", "주버나일이 되면 탈피 껍질로 암수를 알 수 있어요. 수컷은 성숙하면 짧게, 암컷은 오래 살아요"],
-  ["방해 없는 펫", "투명한 부분은 클릭이 뒤 창으로 통과. 새 버전은 자동으로 받아 끌 때 설치돼요"],
+  ["4개 언어", "한국어 · English · 简体中文 · 日本語. 처음 켤 때 고르고, 메뉴에서 언제든 바꿀 수 있어요"],
+  ["방해 없는 펫", "투명한 부분은 클릭이 뒤 창으로 통과. 컴퓨터 켤 때 자동 실행도 고를 수 있고, 새 버전은 자동으로 받아 끌 때 설치돼요"],
 ];
 
 export default function DesktopTarantula() {
-  const [copied, setCopied] = useState(false);
-  const copy = async () => {
+  const [copied, setCopied] = useState("");
+  const copy = async (cmd: string) => {
     try {
-      await navigator.clipboard.writeText(INSTALL);
-      setCopied(true);
-      setTimeout(() => setCopied(false), 1500);
+      await navigator.clipboard.writeText(cmd);
+      setCopied(cmd);
+      setTimeout(() => setCopied(""), 1500);
     } catch {
       // 클립보드 권한이 없으면 명령어를 직접 선택해서 복사
     }
@@ -60,11 +65,16 @@ export default function DesktopTarantula() {
 
       <Panel>
         <h3>설치</h3>
-        <Muted>Mac은 터미널에 한 줄이면 끝나요 (경고 창 없이 설치하고 바로 실행)</Muted>
-        <Code>
-          <code>{INSTALL}</code>
-          <Button onClick={copy}>{copied ? "복사됨" : "복사"}</Button>
-        </Code>
+        <Muted>한 줄이면 끝나요 (경고 창 없이 설치하고 바로 실행)</Muted>
+        {INSTALL.map(({ label, cmd }) => (
+          <div key={label}>
+            <Muted>{label}</Muted>
+            <Code>
+              <code>{cmd}</code>
+              <Button onClick={() => copy(cmd)}>{copied === cmd ? "복사됨" : "복사"}</Button>
+            </Code>
+          </div>
+        ))}
         <Row>
           {DOWNLOADS.map((d) => (
             <a key={d.file} href={`${DL}/${d.file}`}>
