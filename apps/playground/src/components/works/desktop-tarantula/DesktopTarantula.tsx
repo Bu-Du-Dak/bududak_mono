@@ -6,7 +6,7 @@ import { Button, Muted, Panel, Row } from "../common/styles";
 // 데스크톱 앱(Electron) 소개·다운로드. 앱 소스: github.com/Bu-Du-Dak/desktop-tarantula
 const REPO = "https://github.com/Bu-Du-Dak/desktop-tarantula";
 // 버전을 박은 주소라 새 릴리스가 나와도 링크가 깨지지 않는다 (설치한 앱은 자동 업데이트로 최신을 받는다)
-const VERSION = "1.4.1";
+const VERSION = "1.4.2";
 const DL = `${REPO}/releases/download/v${VERSION}`;
 const RAW = "https://raw.githubusercontent.com/Bu-Du-Dak/desktop-tarantula/main";
 const INSTALL = [
