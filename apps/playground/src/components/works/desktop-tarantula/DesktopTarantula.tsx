@@ -7,7 +7,7 @@ import { Button, Muted, Panel, Row } from "../common/styles";
 const REPO = "https://github.com/Bu-Du-Dak/desktop-tarantula";
 const ITCH = "https://bududak.itch.io/desktop-tarantula";
 // 버전을 박은 주소라 새 릴리스가 나와도 링크가 깨지지 않는다 (설치한 앱은 자동 업데이트로 최신을 받는다)
-const VERSION = "1.5.0";
+const VERSION = "1.5.1";
 const DL = `${REPO}/releases/download/v${VERSION}`;
 const RAW = "https://raw.githubusercontent.com/Bu-Du-Dak/desktop-tarantula/main";
 const INSTALL = [
